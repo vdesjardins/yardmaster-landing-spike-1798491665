@@ -1,0 +1,11 @@
+name: Landing spike
+on:
+  push:
+    branches:
+      - 'queue/**'
+permissions: {}
+jobs:
+  spike-check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo Synthetic queue check
